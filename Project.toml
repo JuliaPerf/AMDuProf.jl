@@ -1,0 +1,10 @@
+name = "AMDuProf"
+uuid = "daa9b3a6-8962-499d-9a2c-78f8dd591076"
+authors = ["Valentin Churavy <v.churavy@gmail.com>"]
+version = "0.1.0"
+
+[deps]
+Libdl = "8f399da3-3557-5675-b5ff-fb832c97cbdb"
+
+[compat]
+Libdl = "1.10.0"
